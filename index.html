@@ -1102,7 +1102,7 @@ document.getElementById('gmGo').addEventListener('click', function () {
 <h2>注記</h2>
 <p class="note">・2012〜2014年のアカデミー賞結果は、グループ内で確認できる投稿がなく「記録未確認」としました。<br>・コメントの投稿者名はFacebookの仕様上この調査では取得できないため、選者感想は無記名で収録しました。<br>・本資料は非公開グループ内の記録の転記を含むため、取り扱いはグループ内資料に準じます。</p>
 </div></template>
-<div class="footbar"><a class="bar-btn" href="#top"><span class="ui-ic ic-up"></span> トップ</a><button type="button" class="bar-btn" id="fbGacha"><span class="ui-ic ic-gacha"></span> ガチャで選ぶ</button><span class="foot-note">全関映アーカイブ 全83作品（v150）</span></div>
+<div class="footbar"><a class="bar-btn" href="#top"><span class="ui-ic ic-up"></span> トップ</a><button type="button" class="bar-btn" id="fbGacha"><span class="ui-ic ic-gacha"></span> ガチャで選ぶ</button><span class="foot-note">全関映アーカイブ 全83作品（v151）</span></div>
 
 <div class="overlay" id="workModal">
  <div class="modal-card">
@@ -10608,7 +10608,7 @@ if(window.__nb26) return; window.__nb26=1;
    On load, fetch the tiny version.txt next to this page (no-store).
    If the published version is newer than this file, reload once
    with a cache-busting ?v= so the browser/CDN serve the new file. */
-var MY_VER=150;
+var MY_VER=151;
 try{
   if(location.protocol!=="http:"&&location.protocol!=="https:") return;
   var m=/[?&]v=(\d+)/.exec(location.search);
@@ -13145,7 +13145,7 @@ document.addEventListener("click",function(ev){
   var a=ev.target&&ev.target.closest?ev.target.closest("a"):null;
   if(!a) return;
   var href=a.getAttribute("href")||"";
-  if(!/youtube\.com|youtu\.be/.test(href)) return;
+  if(!/youtube\.com|youtu\.be/.test(href)&&!/script\.google\.com\/macros/.test(href)) return;
   try{ if(window.ZKE_BGM_STOP) ZKE_BGM_STOP(); }catch(e){}
   try{ if(window.ZKE_THEME_PAUSE) ZKE_THEME_PAUSE(); }catch(e){}
   try{ if(localStorage.getItem("zkeSndOn")==="1"){ var b=document.querySelector(".snd-btn"); if(b) b.click(); } }catch(e){}
